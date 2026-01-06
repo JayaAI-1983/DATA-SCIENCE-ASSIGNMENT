@@ -1,0 +1,216 @@
+sl_no,ssc_p,hsc_p,degree_p,etest_p,mba_p,salary,ssc_b,hsc_b,hsc_s,degree_t,workex,specialisation,status,gender
+1,62.47,96.08,94.51,41.07,45.73,599256.5565,Central,Central,Science,Others,No,Mkt&Fin,Placed,F
+2,97.04,78.3,75,87.81,77.43,599256.5565,Others,Others,Science,Comm&Mgmt,Yes,Mkt&HR,Not Placed,F
+3,83.92,71,64.05,57.65,67.11,490481,Central,Central,Science,Others,No,Mkt&Fin,Placed,M
+4,75.92,79.43,67.72,94.71,75.2,917749,Others,Others,Commerce,Others,No,Mkt&HR,Placed,M
+5,49.36,66.14,96.84,98.05,50.08,599256.5565,Others,Central,Arts,Sci&Tech,Yes,Mkt&HR,Not Placed,M
+6,49.36,83.8,49.2,51.13,84.21,605641,Others,Central,Science,Sci&Tech,Yes,Mkt&Fin,Not Placed,F
+7,43.49,42.86,75.17,67.73,91.77,678490,Others,Central,Science,Others,No,Mkt&Fin,Placed,M
+8,91.97,73.96,70.35,40.07,53,226707,Others,Central,Commerce,Sci&Tech,Yes,Mkt&Fin,Not Placed,F
+9,76.07,49.52,76.69,75.9,45.74,490954,Central,Others,Arts,Comm&Mgmt,No,Mkt&Fin,Not Placed,M
+10,82.48,47.21,41.09,76.44,41.42,599256.5565,Central,Others,Arts,Comm&Mgmt,No,Mkt&Fin,Placed,M
+11,41.24,60.51,92.33,54.85,78.52,856302,Central,Central,Commerce,Sci&Tech,No,Mkt&Fin,Placed,F
+12,98.19,45.51,95.93,73.5,76.43,450530,Others,Central,Commerce,Comm&Mgmt,No,Mkt&Fin,Placed,M
+13,89.95,45.65,73.91,53.53,72.8,838875,Central,Others,Arts,Sci&Tech,Yes,Mkt&HR,Not Placed,F
+14,52.74,58.68,81.8,49.65,53.92,974205,Others,Others,Science,Others,Yes,Mkt&HR,Placed,F
+15,50.91,98.77,95.35,79.09,63.45,885499,Others,Others,Arts,Others,Yes,Mkt&HR,Not Placed,M
+16,51,50.52,82.43,59.56,75.67,599256.5565,Central,Others,Commerce,Comm&Mgmt,Yes,Mkt&HR,Placed,F
+17,58.25,41.03,49.15,75.42,69.81,791784,Central,Central,Science,Sci&Tech,No,Mkt&HR,Placed,M
+18,71.49,85.8,74.58,65.99,99.27,455733,Others,Others,Science,Sci&Tech,No,Mkt&Fin,Placed,M
+19,65.92,88.41,76.4,99.06,48.19,990733,Central,Central,Commerce,Comm&Mgmt,Yes,Mkt&HR,Not Placed,F
+20,57.47,60.78,65.45,48.97,81.71,588287,Others,Others,Commerce,Others,No,Mkt&HR,Not Placed,M
+21,76.71,67.88,84.19,67.88,64.26,297947,Others,Others,Commerce,Comm&Mgmt,No,Mkt&HR,Placed,F
+22,48.37,78.99,96.06,80.83,65.69,780148,Others,Others,Arts,Others,No,Mkt&HR,Placed,M
+23,57.53,42.88,95.53,63.73,83.06,458409,Others,Others,Arts,Sci&Tech,Yes,Mkt&HR,Placed,M
+24,61.98,96.95,67.05,98.48,81.55,599256.5565,Others,Others,Science,Others,Yes,Mkt&HR,Not Placed,M
+25,67.36,93.2,46.79,83.31,99.48,599256.5565,Central,Central,Commerce,Comm&Mgmt,Yes,Mkt&HR,Placed,M
+26,87.11,55.65,99.09,79.42,47.7,724907,Central,Central,Science,Sci&Tech,No,Mkt&Fin,Not Placed,M
+27,51.98,40.92,90.33,85.42,46.25,303861,Others,Others,Science,Comm&Mgmt,Yes,Mkt&Fin,Placed,F
+28,70.85,96.01,47.48,97.16,83.46,599256.5565,Others,Others,Science,Comm&Mgmt,Yes,Mkt&HR,Placed,F
+29,75.54,70.06,95.25,94.47,74.7,599256.5565,Central,Central,Science,Others,Yes,Mkt&Fin,Placed,F
+30,42.79,72.36,92.19,83.46,56.45,223491,Central,Others,Commerce,Comm&Mgmt,Yes,Mkt&Fin,Placed,F
+31,76.45,81.04,71.13,84.95,44.77,599256.5565,Others,Others,Science,Others,Yes,Mkt&Fin,Placed,F
+32,50.23,76.95,75.48,48.76,45.14,599256.5565,Central,Central,Commerce,Sci&Tech,Yes,Mkt&Fin,Placed,F
+33,43.9,96.63,63.94,46.17,93.65,599256.5565,Others,Others,Commerce,Others,No,Mkt&HR,Not Placed,M
+34,96.93,96.66,43.29,74.25,51.51,599256.5565,Central,Others,Arts,Sci&Tech,No,Mkt&Fin,Placed,M
+35,97.94,92.03,60.11,41.1,59.4,599256.5565,Others,Central,Commerce,Others,Yes,Mkt&Fin,Not Placed,F
+36,88.5,78.18,88.17,68.94,53.6,599256.5565,Central,Central,Arts,Comm&Mgmt,Yes,Mkt&Fin,Placed,F
+37,58.28,88.06,40.28,52.62,61.3,934566,Others,Central,Commerce,Others,No,Mkt&HR,Placed,M
+38,45.86,80.63,60.01,60.76,44.17,288599,Central,Others,Commerce,Others,No,Mkt&HR,Not Placed,M
+39,81.05,74.4,63.89,86.55,71.14,807666,Central,Central,Commerce,Sci&Tech,Yes,Mkt&HR,Placed,M
+40,66.41,47.71,72.24,96.47,44.06,990452,Others,Central,Arts,Comm&Mgmt,Yes,Mkt&HR,Not Placed,F
+41,47.32,88.67,95.19,44.34,88.02,599256.5565,Central,Central,Arts,Others,Yes,Mkt&HR,Not Placed,F
+42,69.71,89.24,60.78,72.05,54.02,599256.5565,Others,Central,Science,Comm&Mgmt,Yes,Mkt&HR,Placed,F
+43,42.06,77.56,60.82,92.95,72.4,451249,Central,Central,Arts,Others,No,Mkt&HR,Not Placed,M
+44,94.56,89.23,84.25,44.95,92.8,599256.5565,Others,Central,Arts,Others,Yes,Mkt&Fin,Not Placed,M
+45,55.53,79.09,67.13,89.47,79.05,855404,Central,Others,Arts,Comm&Mgmt,Yes,Mkt&Fin,Placed,F
+46,79.75,52.4,53.48,61.47,71.98,903858,Others,Others,Arts,Others,Yes,Mkt&Fin,Not Placed,F
+47,58.7,56.44,67.15,59.33,59.46,620348,Central,Central,Science,Comm&Mgmt,Yes,Mkt&HR,Placed,M
+48,71.2,52.88,48.45,98.65,59.98,599256.5565,Others,Central,Arts,Others,No,Mkt&HR,Placed,M
+49,72.8,62.64,50.58,52.05,80.17,599256.5565,Central,Central,Commerce,Sci&Tech,No,Mkt&HR,Placed,M
+50,51.09,42.34,69.9,81.59,99.65,269744,Others,Others,Commerce,Comm&Mgmt,No,Mkt&HR,Placed,M
+51,98.18,77.1,65.14,89.29,79.71,599256.5565,Others,Others,Arts,Others,Yes,Mkt&HR,Not Placed,F
+52,86.51,60.19,94.89,42.47,73.47,536095,Others,Others,Arts,Others,Yes,Mkt&Fin,Placed,M
+53,96.37,79.34,61.74,80.22,83.84,924288,Central,Others,Commerce,Sci&Tech,No,Mkt&Fin,Placed,M
+54,93.69,63.12,74.84,97.09,67.91,791737,Others,Others,Commerce,Comm&Mgmt,Yes,Mkt&HR,Not Placed,M
+55,75.87,80.9,77.94,47.45,43.61,599256.5565,Central,Others,Science,Others,Yes,Mkt&HR,Placed,F
+56,95.31,60.44,40.79,93.77,73.74,691022,Others,Others,Commerce,Sci&Tech,No,Mkt&HR,Placed,F
+57,45.31,55.64,79.81,75.69,97.46,548404,Central,Others,Commerce,Others,No,Mkt&HR,Not Placed,M
+58,51.76,69.76,50.68,77,50.52,599256.5565,Others,Others,Arts,Comm&Mgmt,No,Mkt&Fin,Not Placed,M
+59,42.71,81.57,97.66,76.78,81.4,599256.5565,Central,Central,Commerce,Others,No,Mkt&HR,Not Placed,M
+60,59.52,60.9,48.92,57.93,52.06,844957,Central,Central,Science,Others,Yes,Mkt&HR,Not Placed,F
+61,63.32,96.2,64.88,96.11,72.15,599256.5565,Others,Central,Commerce,Others,Yes,Mkt&HR,Not Placed,F
+62,56.28,42.35,45.12,96.84,45.8,599256.5565,Central,Central,Arts,Others,No,Mkt&HR,Not Placed,F
+63,89.72,65.08,99.81,77.52,67.02,599256.5565,Central,Others,Arts,Sci&Tech,Yes,Mkt&Fin,Not Placed,M
+64,61.41,98.05,70.13,87.01,85.37,791436,Others,Others,Commerce,Sci&Tech,No,Mkt&HR,Placed,F
+65,56.86,72.88,75.72,76.74,60.85,285075,Central,Central,Arts,Comm&Mgmt,No,Mkt&HR,Not Placed,M
+66,72.56,65.41,44.02,69.06,79.89,451936,Central,Others,Science,Sci&Tech,Yes,Mkt&Fin,Not Placed,M
+67,48.46,74.11,85,79.65,87.73,599256.5565,Central,Central,Science,Sci&Tech,No,Mkt&Fin,Not Placed,M
+68,88.13,74.56,52.59,73.18,95.63,599256.5565,Others,Others,Commerce,Comm&Mgmt,Yes,Mkt&Fin,Placed,F
+69,44.47,83.9,93.88,75.85,54.08,333706,Central,Central,Commerce,Sci&Tech,Yes,Mkt&HR,Placed,M
+70,99.21,47.66,52.31,87.03,63.96,724226,Others,Others,Commerce,Sci&Tech,Yes,Mkt&HR,Not Placed,F
+71,86.33,55,51.44,68.85,49.14,599256.5565,Central,Others,Arts,Comm&Mgmt,Yes,Mkt&Fin,Not Placed,F
+72,51.92,74.83,42.19,42.45,99.55,258137,Central,Central,Science,Comm&Mgmt,No,Mkt&Fin,Not Placed,M
+73,40.33,92.03,68.32,49.84,95.62,261662,Central,Others,Science,Comm&Mgmt,Yes,Mkt&Fin,Placed,M
+74,88.93,73.71,73.89,66.32,72.4,472304,Others,Central,Arts,Others,No,Mkt&Fin,Placed,F
+75,82.41,54.32,43.94,83.49,90.52,893109,Central,Central,Science,Others,No,Mkt&Fin,Not Placed,M
+76,83.74,80.79,86.53,75.6,71.26,372424,Central,Central,Commerce,Comm&Mgmt,No,Mkt&Fin,Placed,F
+77,86.28,84.39,67.2,79.02,77.42,599256.5565,Others,Central,Commerce,Comm&Mgmt,No,Mkt&HR,Not Placed,M
+78,44.44,54.29,71.46,68.76,45.35,254804,Central,Others,Commerce,Comm&Mgmt,Yes,Mkt&HR,Placed,F
+79,61.51,62.66,66.45,76.94,85.32,810524,Others,Others,Science,Others,Yes,Mkt&HR,Placed,F
+80,46.95,72.06,64.05,59.74,47.66,599256.5565,Others,Others,Commerce,Others,No,Mkt&Fin,Not Placed,F
+81,91.79,69.79,73.58,68.21,89.56,807399,Central,Central,Arts,Sci&Tech,No,Mkt&Fin,Not Placed,F
+82,77.4,63.38,49.31,84.66,86.92,922886,Others,Others,Arts,Sci&Tech,Yes,Mkt&Fin,Not Placed,M
+83,59.85,57.86,50.92,92.31,82.52,386211,Central,Central,Science,Comm&Mgmt,No,Mkt&Fin,Not Placed,M
+84,43.81,46,91.71,66.02,42.17,845917,Others,Others,Arts,Others,Yes,Mkt&Fin,Placed,F
+85,58.66,43.21,96.77,42.62,58.19,247275,Others,Others,Arts,Others,No,Mkt&Fin,Placed,F
+86,59.51,97.51,62.4,49.7,55.79,919078,Central,Others,Science,Others,Yes,Mkt&HR,Placed,M
+87,83.78,90.83,56.24,41.25,61.61,599256.5565,Others,Central,Commerce,Comm&Mgmt,No,Mkt&HR,Not Placed,M
+88,78.25,61.29,78.64,79.2,45.26,899381,Others,Others,Commerce,Sci&Tech,No,Mkt&Fin,Placed,M
+89,93.23,97.41,64.52,59.94,96.22,599256.5565,Others,Others,Commerce,Comm&Mgmt,Yes,Mkt&HR,Not Placed,M
+90,68.33,80.61,41.52,72.55,73.23,599256.5565,Others,Central,Science,Sci&Tech,No,Mkt&Fin,Placed,M
+91,47.18,68.95,49.37,69.6,58.33,511808,Others,Others,Arts,Sci&Tech,No,Mkt&HR,Not Placed,M
+92,82.79,69.58,82.96,44.89,63.82,503602,Central,Central,Commerce,Comm&Mgmt,Yes,Mkt&Fin,Not Placed,F
+93,85.65,45,79.54,64.2,66.83,381384,Others,Others,Commerce,Sci&Tech,No,Mkt&Fin,Placed,M
+94,73.68,45.5,41.63,53.23,76.04,505290,Central,Central,Science,Sci&Tech,Yes,Mkt&HR,Not Placed,M
+95,86.26,76.15,53.32,65.1,70.94,303079,Others,Central,Commerce,Others,Yes,Mkt&HR,Not Placed,F
+96,69.63,73.22,53.86,52.21,95.16,530209,Central,Others,Science,Sci&Tech,No,Mkt&Fin,Placed,M
+97,71.36,52.76,80.31,90.43,69.82,599256.5565,Central,Central,Arts,Comm&Mgmt,No,Mkt&Fin,Not Placed,M
+98,65.65,96.77,41.18,50.45,99.53,583256,Others,Central,Science,Comm&Mgmt,No,Mkt&HR,Not Placed,M
+99,41.53,86.88,46.25,97.65,91.09,214400,Others,Central,Science,Sci&Tech,No,Mkt&HR,Not Placed,M
+100,46.47,46.81,87.99,64.95,52.51,537155,Others,Central,Science,Others,No,Mkt&Fin,Placed,M
+101,41.89,95.86,50.71,90.77,95.84,599256.5565,Central,Central,Science,Others,No,Mkt&HR,Placed,F
+102,78.18,98.45,79.16,77.73,46.98,599256.5565,Others,Central,Arts,Sci&Tech,No,Mkt&Fin,Not Placed,M
+103,58.86,99.76,54.29,84.12,89.05,599256.5565,Central,Others,Arts,Sci&Tech,Yes,Mkt&Fin,Placed,F
+104,70.51,43.35,45.97,86.06,62.84,599256.5565,Central,Central,Commerce,Comm&Mgmt,No,Mkt&Fin,Not Placed,F
+105,94.45,84.22,54.59,70.29,92.68,599256.5565,Central,Central,Arts,Sci&Tech,Yes,Mkt&Fin,Not Placed,M
+106,54.96,72.75,83.34,72.6,92.08,860831,Others,Others,Arts,Others,No,Mkt&HR,Not Placed,F
+107,64.62,82.35,91.34,70.84,88.36,759452,Others,Others,Commerce,Sci&Tech,No,Mkt&HR,Not Placed,M
+108,85.33,98.12,89.81,75.28,87.4,599256.5565,Central,Others,Arts,Comm&Mgmt,Yes,Mkt&HR,Not Placed,F
+109,53.73,81.28,63.83,41.76,58.28,599256.5565,Central,Others,Science,Comm&Mgmt,No,Mkt&HR,Placed,F
+110,44.62,90.22,80.09,63.73,44.86,599256.5565,Others,Others,Science,Comm&Mgmt,No,Mkt&HR,Not Placed,M
+111,57.39,92.01,52.3,76.37,64.18,599256.5565,Central,Others,Commerce,Comm&Mgmt,Yes,Mkt&HR,Placed,M
+112,49.67,90.31,57.59,75.86,50.41,599256.5565,Others,Others,Commerce,Comm&Mgmt,No,Mkt&HR,Placed,M
+113,95.78,65.57,93.78,87.58,81.7,599256.5565,Central,Central,Commerce,Sci&Tech,No,Mkt&Fin,Not Placed,M
+114,88.49,53.35,40.78,79.3,60.77,708071,Others,Central,Science,Sci&Tech,No,Mkt&HR,Not Placed,M
+115,78,63.8,45.13,99.53,98.54,559874,Central,Others,Arts,Sci&Tech,Yes,Mkt&HR,Placed,F
+116,92.29,93.51,52.47,57.03,78.46,599256.5565,Others,Central,Science,Sci&Tech,No,Mkt&Fin,Placed,F
+117,88.22,48.8,41.59,61.55,89.35,296198,Central,Central,Commerce,Comm&Mgmt,No,Mkt&HR,Placed,F
+118,51.19,70.8,50.89,63.03,47.95,254673,Others,Central,Arts,Others,No,Mkt&HR,Not Placed,F
+119,93.55,53.99,74.98,67.95,91.72,599256.5565,Others,Others,Arts,Sci&Tech,No,Mkt&Fin,Placed,F
+120,72.36,74.88,65.29,90.16,95.37,599256.5565,Central,Others,Science,Others,Yes,Mkt&HR,Not Placed,F
+121,88.45,91.79,93.56,54.15,69.22,653737,Central,Central,Commerce,Sci&Tech,Yes,Mkt&HR,Not Placed,F
+122,93.77,92.82,89.05,86.56,76.38,599256.5565,Others,Others,Science,Sci&Tech,No,Mkt&HR,Not Placed,M
+123,59.08,54.2,60.51,64.32,85.89,859628,Central,Central,Arts,Others,No,Mkt&Fin,Placed,M
+124,46.6,94.46,55.57,76.11,50.49,259393,Others,Central,Science,Comm&Mgmt,Yes,Mkt&HR,Not Placed,F
+125,53.68,75.51,62.78,77.95,70.15,599256.5565,Central,Central,Science,Sci&Tech,Yes,Mkt&HR,Not Placed,F
+126,65.63,61.01,75.42,62.37,63.92,599256.5565,Others,Central,Commerce,Sci&Tech,No,Mkt&Fin,Not Placed,M
+127,89.08,82.49,56.08,70.76,48.78,679047,Others,Others,Commerce,Sci&Tech,Yes,Mkt&HR,Not Placed,M
+128,91.64,68.9,77.45,64.78,62.05,599256.5565,Others,Others,Arts,Others,No,Mkt&Fin,Not Placed,M
+129,40.42,62.68,64.56,44.15,44.09,599256.5565,Others,Others,Science,Comm&Mgmt,Yes,Mkt&Fin,Placed,M
+130,70.64,82.31,73.12,66.23,41.55,901809,Others,Central,Science,Others,Yes,Mkt&HR,Not Placed,F
+131,65.04,54.92,66.17,45.84,48.11,464326,Others,Others,Science,Others,Yes,Mkt&Fin,Not Placed,M
+132,53.33,59.82,57.67,64.3,97.79,599256.5565,Central,Central,Arts,Comm&Mgmt,Yes,Mkt&Fin,Placed,F
+133,47.19,66.07,96.91,75.58,72.97,991223,Central,Others,Arts,Others,No,Mkt&HR,Not Placed,F
+134,60.26,55.22,85.82,74.76,97.95,599256.5565,Central,Central,Commerce,Comm&Mgmt,Yes,Mkt&Fin,Placed,F
+135,96.57,64.31,48.41,79.76,65.95,625053,Others,Central,Commerce,Sci&Tech,Yes,Mkt&Fin,Not Placed,M
+136,59.39,74.29,92.11,45.72,58.71,870522,Others,Central,Commerce,Comm&Mgmt,No,Mkt&HR,Placed,M
+137,71.13,84.46,69.25,79.13,70.37,428232,Others,Others,Science,Sci&Tech,Yes,Mkt&HR,Placed,F
+138,82.18,86.03,93.67,58.73,66.37,543346,Others,Others,Science,Others,Yes,Mkt&HR,Not Placed,F
+139,61.82,89.37,87.99,63.94,46.34,414221,Central,Others,Commerce,Others,No,Mkt&Fin,Not Placed,F
+140,98.31,84.65,65.51,91.48,78.45,599256.5565,Central,Others,Science,Sci&Tech,Yes,Mkt&HR,Not Placed,M
+141,97.75,80.86,41.35,40.54,52.96,658679,Others,Central,Commerce,Others,No,Mkt&Fin,Placed,F
+142,55.11,54.25,56.12,75.3,77.18,599256.5565,Central,Others,Arts,Comm&Mgmt,No,Mkt&Fin,Placed,M
+143,69.83,64.01,72.5,75.92,79.01,599256.5565,Central,Others,Commerce,Sci&Tech,No,Mkt&Fin,Placed,F
+144,58.05,68.66,78.01,63.8,49.12,599256.5565,Others,Central,Arts,Others,No,Mkt&Fin,Not Placed,F
+145,57.09,44.97,55.47,54.22,43.68,590700,Central,Central,Science,Sci&Tech,Yes,Mkt&Fin,Placed,F
+146,42.21,71.7,48.36,54.08,86.85,790053,Others,Central,Commerce,Comm&Mgmt,No,Mkt&Fin,Placed,M
+147,76.57,66.18,90.1,93.02,67.59,599256.5565,Central,Others,Science,Comm&Mgmt,Yes,Mkt&Fin,Not Placed,M
+148,70.16,88.13,99.06,66.52,43.49,599256.5565,Others,Central,Arts,Others,Yes,Mkt&HR,Placed,F
+149,43.09,98.67,71.54,59.85,99.69,894841,Others,Central,Arts,Comm&Mgmt,Yes,Mkt&HR,Placed,M
+150,56.72,73.36,50.3,66.93,43.47,251750,Others,Central,Arts,Sci&Tech,Yes,Mkt&Fin,Not Placed,F
+151,94.5,59.36,56.34,80.16,81.7,599256.5565,Others,Others,Science,Comm&Mgmt,Yes,Mkt&Fin,Placed,M
+152,54.37,42.6,41.1,48.75,99.02,220114,Central,Central,Science,Sci&Tech,Yes,Mkt&HR,Not Placed,M
+153,48.69,95.48,94.86,66.97,54.35,755560,Others,Others,Science,Sci&Tech,Yes,Mkt&Fin,Not Placed,M
+154,69.37,95.15,47.07,75.27,48.53,265766,Others,Others,Science,Comm&Mgmt,Yes,Mkt&HR,Not Placed,F
+155,99.14,55.18,74.59,96.92,47.28,599256.5565,Others,Central,Arts,Others,Yes,Mkt&HR,Not Placed,M
+156,54.52,81.72,56.44,55.15,58.2,571547,Central,Central,Arts,Comm&Mgmt,Yes,Mkt&HR,Not Placed,M
+157,80.33,44.53,73.25,61.56,46.06,310019,Others,Others,Commerce,Sci&Tech,No,Mkt&Fin,Placed,F
+158,85.7,49.97,79.09,62.76,81.53,472653,Central,Central,Commerce,Sci&Tech,No,Mkt&Fin,Placed,F
+159,54.26,53.01,89.78,76.33,43.74,331860,Others,Central,Science,Comm&Mgmt,No,Mkt&HR,Not Placed,F
+160,83.69,57.67,52.39,61.4,70.57,336466,Central,Others,Arts,Others,Yes,Mkt&HR,Not Placed,F
+161,62.07,99.75,40.66,72.01,99.8,599256.5565,Central,Others,Arts,Others,No,Mkt&HR,Placed,M
+162,77.94,81.82,48.21,86.91,88.84,556197,Others,Central,Arts,Sci&Tech,No,Mkt&HR,Not Placed,M
+163,78.01,63.05,94,82.32,76.91,831042,Central,Others,Commerce,Sci&Tech,No,Mkt&HR,Not Placed,M
+164,72.15,84.23,92.43,66.78,58.38,599256.5565,Others,Central,Commerce,Others,Yes,Mkt&Fin,Not Placed,M
+165,45.42,94.92,75.84,91.85,77.43,741141,Others,Central,Arts,Comm&Mgmt,Yes,Mkt&HR,Placed,M
+166,90.12,97.52,76.03,73.49,71.62,599256.5565,Others,Central,Arts,Sci&Tech,Yes,Mkt&Fin,Placed,F
+167,59.25,43.47,79.9,72.39,65.57,599256.5565,Central,Others,Arts,Sci&Tech,Yes,Mkt&HR,Not Placed,M
+168,51.19,63.67,50.52,42.05,47.84,829400,Central,Central,Commerce,Others,No,Mkt&Fin,Not Placed,M
+169,42.45,46.41,94.86,99.2,93.2,976613,Others,Central,Arts,Comm&Mgmt,No,Mkt&Fin,Placed,M
+170,75.45,60.14,65.13,47.38,66.99,410141,Others,Central,Arts,Others,No,Mkt&Fin,Placed,F
+171,80.65,50.18,62.99,53.87,51.68,599256.5565,Central,Others,Science,Comm&Mgmt,No,Mkt&Fin,Not Placed,F
+172,41,78.81,71.14,43.1,62.07,578318,Others,Others,Science,Comm&Mgmt,Yes,Mkt&Fin,Not Placed,M
+173,70.73,63.3,42.82,78.4,64.85,599256.5565,Others,Others,Commerce,Comm&Mgmt,Yes,Mkt&Fin,Placed,F
+174,53.59,53.76,49.98,53.48,89.65,599256.5565,Others,Others,Arts,Sci&Tech,Yes,Mkt&HR,Placed,F
+175,78.71,55.96,84.28,50.8,84.02,525578,Central,Others,Arts,Others,No,Mkt&Fin,Placed,F
+176,50.46,61.62,44.97,45.31,86.16,913184,Central,Central,Science,Others,Yes,Mkt&HR,Not Placed,F
+177,81.46,55.6,76.19,46.2,40.66,202337,Central,Others,Commerce,Comm&Mgmt,Yes,Mkt&Fin,Placed,F
+178,63.2,67.19,54.72,75.08,64.97,599256.5565,Others,Others,Science,Sci&Tech,No,Mkt&Fin,Not Placed,F
+179,96.2,41.94,63.36,81.29,68.88,683257,Others,Others,Science,Sci&Tech,No,Mkt&HR,Placed,F
+180,48.25,56.79,57.32,63.84,41.15,925904,Others,Central,Science,Others,Yes,Mkt&Fin,Placed,M
+181,60.46,64.67,61.34,68.79,55.59,391085,Central,Others,Science,Sci&Tech,Yes,Mkt&HR,Placed,M
+182,46.81,76.17,83.14,81.16,85.62,575713,Others,Others,Arts,Sci&Tech,Yes,Mkt&HR,Placed,F
+183,95.48,56.26,57.83,41.04,48.23,599256.5565,Others,Central,Arts,Comm&Mgmt,Yes,Mkt&HR,Not Placed,M
+184,92.64,47.99,73.98,59.39,72.12,599256.5565,Others,Others,Science,Sci&Tech,Yes,Mkt&HR,Not Placed,M
+185,55.48,44.57,68.56,98.39,52.91,698016,Others,Central,Commerce,Comm&Mgmt,Yes,Mkt&Fin,Placed,F
+186,79.6,96.43,79.82,74.81,40.73,599256.5565,Central,Central,Commerce,Others,No,Mkt&Fin,Not Placed,M
+187,89.03,65,96.21,55.25,54.47,599256.5565,Central,Central,Commerce,Sci&Tech,No,Mkt&HR,Placed,F
+188,73.31,74.87,83.95,71.3,98.55,579431,Others,Central,Commerce,Others,No,Mkt&Fin,Placed,F
+189,71.78,95.15,52.9,60.56,88.09,672694,Central,Central,Science,Others,Yes,Mkt&Fin,Placed,F
+190,54.51,44.96,41.87,71.93,97.57,629606,Central,Others,Arts,Sci&Tech,No,Mkt&HR,Placed,M
+191,45.59,92.6,55.74,47.54,69.27,883309,Others,Central,Commerce,Sci&Tech,Yes,Mkt&Fin,Not Placed,M
+192,93.83,73.1,75.7,47.96,46.58,239597,Others,Central,Science,Others,Yes,Mkt&HR,Placed,M
+193,94.03,49.89,43.09,48.61,72.88,599256.5565,Central,Others,Commerce,Sci&Tech,No,Mkt&HR,Placed,M
+194,77.99,64.68,69.78,96.39,67.26,599256.5565,Others,Central,Commerce,Comm&Mgmt,Yes,Mkt&Fin,Not Placed,F
+195,60.34,86.66,75.81,83.97,90.66,599256.5565,Central,Others,Science,Comm&Mgmt,Yes,Mkt&Fin,Placed,F
+196,60.95,68.82,60.05,49.74,45.88,599256.5565,Others,Others,Arts,Sci&Tech,No,Mkt&Fin,Placed,M
+197,83.56,99.12,86.25,51.3,69.29,550831,Central,Others,Arts,Others,No,Mkt&HR,Placed,F
+198,93.83,62.6,46.4,83.85,49,599256.5565,Others,Central,Science,Sci&Tech,No,Mkt&HR,Not Placed,F
+199,93.23,84.97,44.51,49.37,59.48,517437,Central,Central,Arts,Sci&Tech,Yes,Mkt&Fin,Placed,M
+200,86.79,63.58,83.69,54.07,84.24,599256.5565,Central,Central,Science,Others,No,Mkt&Fin,Not Placed,F
+201,78.52,89.75,69.73,97.8,68.56,599256.5565,Central,Others,Science,Others,No,Mkt&Fin,Placed,M
+202,45.05,74.14,81.3,55.32,62.55,853346,Others,Central,Science,Comm&Mgmt,Yes,Mkt&Fin,Placed,F
+203,49.7,43.81,66.09,79.7,63.67,599256.5565,Central,Central,Arts,Others,No,Mkt&HR,Not Placed,M
+204,93.91,42.21,54.78,98.72,67.57,599256.5565,Central,Central,Science,Comm&Mgmt,No,Mkt&Fin,Placed,F
+205,76.39,48.03,89.15,62.46,87.1,599256.5565,Others,Others,Commerce,Others,No,Mkt&HR,Placed,F
+206,40.55,40.82,87.96,41.05,93.53,599256.5565,Others,Others,Arts,Sci&Tech,Yes,Mkt&HR,Not Placed,M
+207,46.09,44.52,81.68,54.65,97.32,659824,Central,Central,Arts,Comm&Mgmt,Yes,Mkt&Fin,Not Placed,M
+208,79.81,81.5,56.33,89.85,87.21,599256.5565,Central,Central,Arts,Comm&Mgmt,Yes,Mkt&Fin,Not Placed,M
+209,40.3,72.06,75.41,91.88,58.92,599256.5565,Others,Central,Arts,Comm&Mgmt,Yes,Mkt&Fin,Not Placed,M
+210,49.65,84.99,61.66,86.11,81.29,235883,Others,Central,Commerce,Sci&Tech,No,Mkt&HR,Not Placed,F
+211,72.92,94.79,45.49,46.79,66.26,599256.5565,Others,Others,Arts,Sci&Tech,Yes,Mkt&Fin,Placed,F
+212,81.51,75.11,95.04,87.73,55.28,943541,Others,Others,Arts,Sci&Tech,Yes,Mkt&Fin,Not Placed,M
+213,79.12,83.57,48.21,95.12,90.45,332163,Others,Others,Science,Sci&Tech,No,Mkt&HR,Placed,F
+214,53.46,85.42,97.01,76.04,42.31,511898,Central,Others,Arts,Sci&Tech,No,Mkt&Fin,Placed,M
+215,82.73,62.67,66.76,96.45,94.11,783888,Others,Central,Commerce,Comm&Mgmt,No,Mkt&HR,Placed,M
